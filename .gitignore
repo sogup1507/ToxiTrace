@@ -1,0 +1,44 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model checkpoints and large trained models
+models/xlm_roberta_checkpoints/
+models/xlm_roberta_toxic_detector/
+
+# Dataset files (will be handled separately)
+data/*.xlsx
+data/*.csv
+data/*.json
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and OS files
+.vscode/
+.idea/
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Local environment backup
+backups/
