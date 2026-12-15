@@ -6,8 +6,6 @@
 </p>
 
 <p align="center">
-  <strong>ToxiTrace – Multilingual Toxic Comment Classification</strong>
-  <br>
   An AI-powered application for detecting toxic comments in English, Hindi, and Hinglish using a fine-tuned XLM-RoBERTa model.
 </p>
 
