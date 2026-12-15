@@ -98,8 +98,13 @@ flowchart TD
     C --> D["Pretrained XLM-RoBERTa Base"]
     D --> E["Fine-Tuned Classification Head"]
     E --> F["Softmax Probabilities"]
-    F --> G["Non-Toxic"]
-    F --> H["Toxic"]
+    F --> G["Binary Classification"]
+    F --> H["Toxicity Score"]
+    G --> I["Non-Toxic / Toxic"]
+    H --> J["Severity Assignment"]
+    J --> K["Neutral"]
+    J --> L["Caution"]
+    J --> M["Toxic"]
 ```
 
 ### Training Configuration
