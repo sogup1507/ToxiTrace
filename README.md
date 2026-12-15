@@ -1,13 +1,22 @@
- <escape></escape>
-# ToxiTrace – Multilingual Toxic Comment Classification
+<table>
+  <tr>
+    <td width="130" align="center" valign="middle">
+      <img src="frontend/src/assets/toxitrace-mark.png"
+           alt="ToxiTrace Logo"
+           width="100">
+    </td>
+    <td valign="middle">
+      <h1>ToxiTrace</h1>
+      <h3>Multilingual Toxic Comment Classification</h3>
+      <p>
+        An AI-powered application for detecting toxic comments
+        in English, Hindi, and Hinglish using a fine-tuned
+        XLM-RoBERTa model.
+      </p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="frontend/src/assets/toxitrace-mark.png" alt="ToxiTrace Logo" width="110">
-</p>
-
-<p align="center">
-  An AI-powered application for detecting toxic comments in English, Hindi, and Hinglish using a fine-tuned XLM-RoBERTa model.
-</p>
 
 ---
 
