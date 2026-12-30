@@ -12,22 +12,22 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Vite, typically http://localhost:5173.
+Open the URL printed by Vite, typically `http://localhost:5173`.
 
 Start the [backend](../backend/README.md) separately to use the Comment Analyzer.
 
 ## API configuration
 
-The backend URL is set in `src/config/api.js` and defaults to `http://127.0.0.1:8000`.
+The frontend sends comment analysis requests to the relative endpoint `POST /analyze` through `src/services/analyzeService.js`.
 
-`src/services/analyzeService.js` sends comment analysis requests to `POST /analyze`.
+During local development, Vite proxies these requests to the FastAPI backend running at `http://127.0.0.1:8000`. This configuration is defined in `vite.config.js`.
 
 ## Source structure
 
 ```text
 src/
 ├── components/   # Home, dashboard, analyzer and shared UI
-├── config/       # API URL and severity thresholds
+├── config/       # API configuration and severity thresholds
 ├── context/      # Theme and application state
 ├── data/         # Demo content
 └── services/     # Backend API integration

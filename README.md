@@ -366,7 +366,7 @@ The frontend will be available at:
 http://localhost:5173
 ```
 
-The frontend currently sends API requests to `http://127.0.0.1:8000`, as configured in `frontend/src/config/api.js`.
+The frontend sends comment analysis requests to the relative endpoint `POST /analyze`. During local development, Vite proxies these requests to the FastAPI backend running at `http://127.0.0.1:8000`, as configured in `frontend/vite.config.js`.
 
 **Note:** The backend must be running and the trained model must be available before comment analysis can work.
 
